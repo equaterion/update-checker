@@ -1,9 +1,9 @@
 {
-  "buildid": "23966181",
+  "buildid": "27209272",
   "manifests": {
-    "1049801": "3333166222065429158"
+    "1049801": "4849327204328738089"
   },
-  "last_update": "2026-06-29",
+  "last_update": "2026-12-07",
   "last_daily": "2026-12-07",
   "store": {
     "version": 2,
@@ -11,7 +11,18 @@
       "category_1": "Multi-player",
       "category_49": "PvP",
       "category_36": "Online PvP",
+      "category_9": "Co-op",
+      "category_38": "Online Co-op",
+      "category_27": "Cross-Platform Multiplayer",
+      "category_13": "Captions available",
       "category_35": "In-App Purchases",
+      "category_64": "Adjustable Text Size",
+      "category_68": "Custom Volume Controls",
+      "category_74": "Playable without Timed Input",
+      "category_79": "Save Anytime",
+      "category_69": "Stereo Sound",
+      "category_70": "Surround Sound",
+      "category_17": "Includes level editor",
       "category_62": "Family Sharing"
     },
     "genres": {
@@ -24,24 +35,24 @@
       "movie_256745301": "BLOCKADE CLASSIC PROMO"
     },
     "screenshots": [
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_753e74d9511a4f2cc78fdd35ce6df952af301c7b.1920x1080.jpg?t=1771860827",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_9060a7971429cf21ac520748f0450199418522dd.1920x1080.jpg?t=1771860827",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_c4af75bb0370a9f30c8324bee6e71bae48f43c75.1920x1080.jpg?t=1771860827",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_9c11d93134162b68a1b755cc6e9da4dadfc895ed.1920x1080.jpg?t=1771860827",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_a7dc3717b50e8bd183f8d3216d2dfc3ee639ea16.1920x1080.jpg?t=1771860827",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_bd22ef53becfe1ceb8f433d8ba16f923bf2f464e.1920x1080.jpg?t=1771860827",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_3a0561f8698c3838d466281c3f4262e7d76c7862.1920x1080.jpg?t=1771860827"
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_753e74d9511a4f2cc78fdd35ce6df952af301c7b.1920x1080.jpg?t=1796663721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_9060a7971429cf21ac520748f0450199418522dd.1920x1080.jpg?t=1796663721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_c4af75bb0370a9f30c8324bee6e71bae48f43c75.1920x1080.jpg?t=1796663721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_9c11d93134162b68a1b755cc6e9da4dadfc895ed.1920x1080.jpg?t=1796663721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_a7dc3717b50e8bd183f8d3216d2dfc3ee639ea16.1920x1080.jpg?t=1796663721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_bd22ef53becfe1ceb8f433d8ba16f923bf2f464e.1920x1080.jpg?t=1796663721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/ss_3a0561f8698c3838d466281c3f4262e7d76c7862.1920x1080.jpg?t=1796663721"
     ],
     "description": {
       "hash": "f4bc2456d8aa7a74e48304def3c2bba3f9b5d6bf0190d1ae7c7113339270dc9c",
       "length": 2193
     },
     "images": {
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/header.jpg?t=1771860827",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/capsule_231x87.jpg?t=1771860827",
-      "capsule_v5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/capsule_184x69.jpg?t=1771860827",
-      "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1049800?t=1771860827",
-      "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1049800?t=1771860827"
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/header.jpg?t=1796663721",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/capsule_231x87.jpg?t=1796663721",
+      "capsule_v5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049800/capsule_184x69.jpg?t=1796663721",
+      "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1049800?t=1796663721",
+      "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1049800?t=1796663721"
     },
     "details": {
       "name": "BLOCKADE",
@@ -60,8 +71,8 @@
         "mac": false,
         "linux": false
       },
-      "supported_languages": "aecc0bbba766fa28d90a77b79f958b32dd218d2fa179ef4fbdf6626b556a3fa6",
-      "website": null,
+      "supported_languages": "e2ff669608ce0931f2aae7776d645d32a6050e09c4ab5c3591a3e200b8d3d4e6",
+      "website": "https://blockade3d.com/",
       "legal_notice": "d2f87ca7d750dfdd5e1a5a025d7a79ccf0e4111ba05e52a513741cf00644b373",
       "pc_requirements": "ede3e9171e253733bc283793eabc362ef008a524b282d0a023ff7bdab4939830",
       "mac_requirements": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
